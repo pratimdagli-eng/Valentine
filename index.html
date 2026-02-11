@@ -2,11 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Happy Valentine’s Day ❤️</title>
+<title>For Nishtha ❤️</title>
 <style>
 body {
 background: linear-gradient(135deg, #ffdde1, #ee9ca7);
-height: 100vh;
+min-height: 100vh;
 margin: 0;
 display: flex;
 align-items: center;
@@ -15,35 +15,70 @@ font-family: Arial, sans-serif;
 }
 .card {
 background: white;
-padding: 40px;
-border-radius: 16px;
+padding: 30px;
+border-radius: 18px;
 text-align: center;
-max-width: 500px;
-box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+max-width: 420px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.25);
 }
 h1 {
 color: #e63946;
+margin-bottom: 10px;
+}
+img {
+width: 100%;
+border-radius: 14px;
+margin: 15px 0;
 }
 p {
-font-size: 18px;
+font-size: 17px;
 color: #333;
 line-height: 1.5;
 }
-.heart {
-font-size: 40px;
-margin-top: 20px;
+button {
+background: #e63946;
+color: white;
+border: none;
+padding: 12px 22px;
+border-radius: 25px;
+font-size: 16px;
+cursor: pointer;
+margin-top: 15px;
+}
+button:hover {
+background: #d62839;
+}
+.hidden {
+display: none;
+margin-top: 18px;
+font-size: 17px;
+color: #444;
 }
 </style>
 </head>
 <body>
 <div class="card">
-<h1>Happy Valentine’s Day ❤️</h1>
+<h1>Happy Valentine’s Day, Nishtha ❤️</h1>
+
+<img src="us.jpg" alt="Us together">
+
 <p>
-I didn’t know how else to say this,<br>
-so I made you a little page.<br><br>
-You make my days better just by being you.
+I didn’t plan this very much…<br>
+I just knew I wanted to do something that would make you smile.
 </p>
-<div class="heart">💖</div>
+
+<button onclick="showMessage()">Open this 💕</button>
+
+<div id="secret" class="hidden">
+I’m stealing you tonight — be ready by 9.<br>
+Dinner’s on me 💖
 </div>
+</div>
+
+<script>
+function showMessage() {
+document.getElementById("secret").style.display = "block";
+}
+</script>
 </body>
 </html>
